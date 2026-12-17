@@ -25,9 +25,32 @@ RUN /opt/python/cp310-cp310/bin/python -m pip install dagster-cloud-cli
 RUN /opt/python/cp311-cp311/bin/python -m pip install dagster-cloud-cli
 RUN /opt/python/cp312-cp312/bin/python -m pip install dagster-cloud-cli
 
-# Create virtual environment using PEX
-COPY generated/gha/dagster-cloud-x86_64.pex /dagster-cloud.pex
-RUN PEX_TOOLS=1 /opt/python/cp312-cp312/bin/python /dagster-cloud.pex venv /venv-dagster-cloud
+# Create virtual environment using PEX. The PEX is bind-mounted instead of COPYed so it is never
+# stored in an image layer (it bundles older wheels than the venv ends up with, and is 80MB).
+RUN --mount=type=bind,source=generated/gha/dagster-cloud-x86_64.pex,target=/dagster-cloud.pex \
+    PEX_TOOLS=1 /opt/python/cp312-cp312/bin/python /dagster-cloud.pex venv /venv-dagster-cloud \
+    && rm -rf /root/.cache/pex
+
+# Patch dependencies of the (upstream-built) PEX that have known vulnerabilities. Exact pins,
+# verified with `pip check` and the test suite; bump when rebuilding or syncing the PEX.
+RUN /venv-dagster-cloud/bin/python -m pip install --no-cache-dir \
+        pip==26.3.1 \
+        setuptools==84.2.1 \
+        filelock==4.6.1 \
+        PyJWT==2.15.1 \
+        cryptography==51.0.1 \
+        anyio==4.16.0 \
+        certifi==2026.11.20 \
+        urllib3==2.8.1 \
+        msgpack==1.2.4 \
+        multidict==7.3.0 \
+        Mako==1.4.3 \
+        fsspec==2026.9.0 \
+        graphql-core==3.2.14 \
+    && /venv-dagster-cloud/bin/python -m pip check
+
+# git-lfs ships in the manylinux base with known Go vulnerabilities and nothing here uses it
+RUN rm -f /usr/local/bin/git-lfs
 
 # Add all the relevant Python binaries to the PATH
 ENV PATH="/venv-dagster-cloud/bin:/opt/python/cp39-cp39/bin:/opt/python/cp310-cp310/bin:/opt/python/cp311-cp311/bin:/opt/python/cp312-cp312/bin:$PATH"
