@@ -1,5 +1,5 @@
 # Use an official manylinux builder (https://github.com/pypa/manylinux#docker-images)
-FROM --platform=linux/amd64 quay.io/pypa/manylinux_2_28_x86_64:latest
+FROM --platform=linux/amd64 quay.io/pypa/manylinux_2_28_x86_64:latest@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
 
 # Install deps
 RUN yum update -y && yum install -y git jq
