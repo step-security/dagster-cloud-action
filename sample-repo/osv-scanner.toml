@@ -1,0 +1,119 @@
+[[IgnoredVulns]]
+id = "GHSA-22wc-j8c9-7gxg"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-386w-3w6q-9c53"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-57mc-wxv7-332q"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-5qxg-3g64-7g62"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-69rv-9gxw-r2jh"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-6hxh-7x44-pwfg"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-6w8w-m5rc-xhvp"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-7mx6-8qvh-pvc4"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-8f2v-28m2-26xx"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-8gxc-gmm5-cjc4"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-c7vg-7rqj-fjhq"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-cx2x-xp53-fq3w"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-f37p-fqrx-f498"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-f65c-c2qh-wf3m"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-fff3-xpx8-wvvv"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-fmp2-7mgr-gp5h"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-gqj6-5294-r46r"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-gvhc-qmqx-22pq"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-h4mc-mqxc-5vrm"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-hjx8-83j4-9x3q"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-j77v-qg7h-37qr"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-jcf5-mpj4-xfg8"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-jcqr-c9r9-vgjh"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-jw9g-h6rh-jp8v"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-q5j8-xrw5-8mhf"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-qg3h-xpfc-449f"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-qhq2-c99f-cqjv"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-v72p-9mx4-gh3c"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-vggp-mrgc-7g8j"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
+
+[[IgnoredVulns]]
+id = "GHSA-x3f4-g3q6-f985"
+reason = "filelock: sample-repo/requirements.txt only; example project for users, not used or executed by the actions"
