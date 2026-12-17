@@ -43,7 +43,7 @@ outputs:
     description: "The ID of the launched run."
 runs:
   using: "docker"
-  image: "docker://ghcr.io/dagster-io/dagster-cloud-action:dev"
+  image: "docker://ghcr.io/step-security/dagster-cloud-action:v1.13.33@sha256:bbffc1e34cd560611196e942d905c7b02f9500217d0fdb0d6714a6deb5574e94" # v1.13.33
   entrypoint: "/run.sh"
   args:
     - ${{ inputs.pr }}
