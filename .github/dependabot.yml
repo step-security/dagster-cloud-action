@@ -1,0 +1,36 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /sample-repo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /sample-repo
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /scripts
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /src
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /tests/test-repos/dagster_project_python_file
+    schedule:
+      interval: daily
